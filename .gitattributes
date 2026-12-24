@@ -1,0 +1,35 @@
+# Keep text files consistent across operating systems.
+* text=auto
+
+# Unity serializes these files as text when Force Text is enabled.
+*.cs text eol=lf
+*.shader text eol=lf
+*.compute text eol=lf
+*.cginc text eol=lf
+*.hlsl text eol=lf
+*.json text eol=lf
+*.asmdef text eol=lf
+*.asmref text eol=lf
+*.unity text=auto eol=lf
+*.prefab text=auto eol=lf
+*.asset text=auto eol=lf
+*.mat text=auto eol=lf
+*.anim text=auto eol=lf
+*.controller text=auto eol=lf
+*.overrideController text=auto eol=lf
+*.playable text=auto eol=lf
+*.meta text eol=lf
+
+# Binary assets must not undergo line-ending conversion.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.psd binary
+*.fbx binary
+*.blend binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.mp4 binary
+*.ttf binary
+*.otf binary
