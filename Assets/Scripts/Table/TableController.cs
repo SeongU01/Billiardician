@@ -51,9 +51,11 @@ namespace Billiardician
                 return;
             }
 
-            if (playWidth < MinDimension || playHeight < MinDimension || cushionThickness < MinDimension)
+            static bool IsValidDimension(float value) => value >= MinDimension && !float.IsInfinity(value);
+
+            if (!IsValidDimension(playWidth) || !IsValidDimension(playHeight) || !IsValidDimension(cushionThickness))
             {
-                Debug.LogError("TableController : Play area dimensions and cushion thickness must be larger than MinDimension.", this);
+                Debug.LogError($"TableController : Play area width, height, and cushion thickness must each be finite and at least {MinDimension}.", this);
                 return;
             }
 
