@@ -73,6 +73,7 @@ namespace Billiardician
              Color color)
         {
             GameObject part = new GameObject(partName);
+            part.layer = gameObject.layer;
 
             part.transform.SetParent(transform, false);
 
